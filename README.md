@@ -1,0 +1,1 @@
+# LiveTranslator-v3-WebExtension-variation
